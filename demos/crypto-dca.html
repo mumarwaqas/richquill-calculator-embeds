@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crypto DCA Profit Tracker — RichQuill Embed Demo</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen font-sans">
+  <header class="bg-slate-900 text-white border-b-4 border-emerald-500">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <div class="flex flex-wrap items-center gap-2 mb-1.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 px-2.5 py-0.5 rounded-full">Investing &amp; Tax</span>
+          
+          <code class="text-[11px] text-slate-400 font-mono">crypto-dca</code>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-extrabold">Crypto DCA Profit Tracker</h1>
+        <p class="text-sm text-slate-300 mt-1">Dollar-cost averaging return and average buy price.</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="index.html" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold">All Demos</a>
+        <a href="https://www.richquill.com/tools/crypto-dca?amount=100&amp;frequency=weekly&amp;months=24&amp;avg_buy_price=48000&amp;current_price=75000" target="_blank" rel="noopener" class="px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold">Open Live &rarr;</a>
+        <button id="themeBtn" type="button" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-6 space-y-6">
+    <!-- Live Embed Container -->
+    <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <h2 class="text-sm font-bold">Live Embedded Widget</h2>
+        <a href="https://www.richquill.com/tools/builder?tool=crypto-dca" target="_blank" rel="noopener" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">Customize in Embed Builder &rarr;</a>
+      </div>
+      <div data-rq-tool="crypto-dca" class="min-h-[220px]"></div>
+    </section>
+
+    <!-- Copyable Snippets -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="rounded-xl bg-slate-900 text-sky-300 p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase text-slate-400">2-Line JS Widget</span>
+          <button id="copyJsBtn" type="button" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs">Copy</button>
+        </div>
+        <pre class="text-[11px] font-mono overflow-x-auto leading-relaxed">&lt;script src="https://www.richquill.com/assets/tools/richquill-tools.js"&gt;&lt;/script&gt;
+&lt;div data-rq-tool="crypto-dca"&gt;&lt;/div&gt;</pre>
+      </div>
+
+      <div class="rounded-xl bg-slate-900 text-emerald-300 p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase text-slate-400">Auto-Resize Iframe</span>
+          <button id="copyIframeBtn" type="button" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs">Copy</button>
+        </div>
+        <pre class="text-[11px] font-mono overflow-x-auto leading-relaxed">&lt;iframe src="https://www.richquill.com/tools/crypto-dca?amount=100&amp;frequency=weekly&amp;months=24&amp;avg_buy_price=48000&amp;current_price=75000" width="100%" height="560" style="border:0;border-radius:12px;" loading="lazy"&gt;&lt;/iframe&gt;</pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://www.richquill.com/assets/tools/richquill-tools.js"></script>
+  <script>
+    const jsSnippet = '<script src="https://www.richquill.com/assets/tools/richquill-tools.js"><\/script>\n<div data-rq-tool="crypto-dca"></div>';
+    const iframeSnippet = '<iframe src="https://www.richquill.com/tools/crypto-dca?amount=100&frequency=weekly&months=24&avg_buy_price=48000&current_price=75000" width="100%" height="560" style="border:0;border-radius:12px;" loading="lazy"></iframe>';
+    function copyVal(text, btn) {
+      const done = () => { const p = btn.textContent; btn.textContent = 'Copied!'; setTimeout(() => btn.textContent = p, 1200); };
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done).catch(() => {});
+    }
+    document.getElementById('copyJsBtn').addEventListener('click', (e) => copyVal(jsSnippet, e.currentTarget));
+    document.getElementById('copyIframeBtn').addEventListener('click', (e) => copyVal(iframeSnippet, e.currentTarget));
+    document.getElementById('themeBtn').addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+  </script>
+</body>
+</html>
