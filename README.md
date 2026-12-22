@@ -2,7 +2,17 @@
 
 Free, browser-based financial calculators, live bullion/FX market portals, and embeddable HTML widgets from [RichQuill](https://www.richquill.com/). Built for bloggers, publishers, educators, and developers who want interactive calculators with zero signup or backend setup.
 
-## 2-Line Universal Embed
+![RichQuill Calculator Link & Embed Builder Walkthrough](assets/loan-emi-builder-guide.png)
+
+## Highlights
+
+- **96 calculators & market tools** searchable right inside the [Interactive Calculator Link & Embed Builder](https://www.richquill.com/tools/builder)
+- **Live 2-way parameter sync** — pre-fill loan amounts, rates, income, or tenures and share exact scenarios via URL
+- **5 output formats** — Share URL, Auto-Resize Iframe Embed, Native JS Widget, HTML Link, and Markdown
+- **Built-in device preview & export** — switch between Desktop, Tablet, and Mobile previews, export results as a high-DPI PNG, or copy a summary
+- **Optional minimalist widget** — toggle **Hide Email Results Box in Embed** for a clean, distraction-free card
+
+## 2-Line Universal JS Widget Embed
 
 Drop any supported RichQuill calculator into an HTML page or blog post using the universal script from [richquill.com/tools](https://www.richquill.com/tools):
 
@@ -20,27 +30,40 @@ Drop any supported RichQuill calculator into an HTML page or blog post using the
 <div data-rq-tool="percentage"></div>
 ```
 
+![JS Widget Embed Example — 50/30/20 Budget Calculator](assets/js-widget-budget-demo.png)
+
+## Display, Theme & Embed Settings
+
+Configure appearance and output format directly in Step 3 of the [Calculator Embed Builder](https://www.richquill.com/tools/builder):
+
+![Display & Embed Settings Quick Reference](assets/embed-settings-annotated.png)
+
+| Setting | Options |
+| --- | --- |
+| **Color Theme** | Light Mode, Dark Mode |
+| **Iframe Height** | Auto-Resize (Responsive), Standard (`560px`), Spacious (`640px`), Tall (`720px`), Compact (`480px`), Compact Ticker (`280px`) |
+| **Email Report Box** | Show (default) or **Hide Email Results Box in Embed** |
+| **Output Formats** | Share URL, Iframe Embed, JS Widget, HTML Link, Markdown |
+| **Preview & Actions** | Desktop / Tablet / Mobile preview, Save PNG, Copy Results, Copy Snippet, Test URL |
+
 ## Custom Parameters & Preset Share URLs
 
-Use the [Interactive Calculator Link & Embed Builder](https://www.richquill.com/tools/builder) to pre-fill starting values and copy responsive embeds in **Share URL**, **Iframe Embed**, **HTML Link**, or **Markdown** format.
-
-Example deep link with preset loan parameters:
+Pre-fill starting values directly in the URL so clients, readers, or students land on your exact scenario:
 
 ```text
 https://www.richquill.com/tools/loan-emi?amount=75000&rate=5.8&years=15
 ```
 
-### Supported Embed Options (via Builder)
-- **Themes:** Light Mode, Dark Mode
-- **Iframe Heights:** Standard (`560px`), Spacious (`640px`), Tall (`720px`), Compact (`480px`), Compact Ticker (`280px`)
-- **Output Formats:** Direct Share URL, Responsive Iframe, HTML Link, Markdown Link
-- **Live Preview:** Desktop, Tablet, and Mobile views
+1. Open the [Calculator Embed Builder](https://www.richquill.com/tools/builder).
+2. Search and select a calculator (e.g., Loan EMI, 50/30/20 Budget, Zakat, FIRE).
+3. Enter default inputs — both the preview and generated link update immediately.
+4. Choose **Share URL**, **Iframe Embed**, **JS Widget**, **HTML Link**, or **Markdown**, then click **Copy** or **Test URL**.
 
 ## Featured Calculators & Direct Links
 
 | Tool | Category | What It Calculates |
 | --- | --- | --- |
-| [Calculator Embed & Link Builder](https://www.richquill.com/tools/builder) | Publisher Suite | Custom presets, themes, iframe heights, and embed snippets |
+| [Calculator Embed & Link Builder](https://www.richquill.com/tools/builder) | Publisher Suite | Custom presets, themes, auto-resize iframes, JS widgets, and PNG previews |
 | [Full Calculators & Rates Hub](https://www.richquill.com/tools) | All Tools | Browse interactive finance, business, costing, health, and utility tools |
 | [50/30/20 Budget Calculator](https://www.richquill.com/tools/budget-50-30-20) | Personal Finance | Splits take-home income into Needs (50%), Wants (30%), and Savings (20%) |
 | [Zakat Wealth & Nisab Calculator](https://www.richquill.com/tools/zakat) | Islamic Finance | Annual 2.5% Zakat across cash, 24K/22K gold, silver, shares, and crypto |
